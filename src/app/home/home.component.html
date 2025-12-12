@@ -1,0 +1,16 @@
+<div class="products-container">
+  <div *ngFor="let product of products" class="product-card">
+
+    <img [src]="product.image" alt="{{ product.name }}" class="product-img" />
+
+    <h3>{{ product.name }}</h3>
+    <p>Price: ${{ product.price }}</p>
+
+    <button (click)="addItem(product)">Add to Cart</button>
+  </div>
+</div>
+
+<br />
+<div class="wallet">
+  <a routerLink="wallet">Go to Wallet</a>
+</div>

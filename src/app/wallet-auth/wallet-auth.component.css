@@ -1,0 +1,104 @@
+/* General page styling */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f5f7fa;
+  color: #333;
+  margin: 20px;
+}
+
+/* Wallet heading */
+h2 {
+  text-align: center;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+/* Wallet box */
+.wallet-box {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.wallet-box h3 {
+  margin-top: 0;
+  color: #555;
+}
+
+.wallet-balance {
+  font-size: 1.8em;
+  font-weight: bold;
+  color: #2e7d32; /* green for balance */
+  margin-top: 10px;
+}
+
+/* Cart container */
+.cart-container {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.cart-container h3 {
+  margin-top: 0;
+  color: #555;
+}
+
+.cart-container ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cart-container li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-container li:last-child {
+  border-bottom: none;
+}
+
+/* Remove button */
+.remove-btn {
+  background: #e53935;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.remove-btn:hover {
+  background: #c62828;
+}
+
+/* Checkout button */
+.action {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.checkout-btn {
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1em;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.checkout-btn:hover {
+  background: #0d47a1;
+}
